@@ -1,0 +1,258 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.continer {
+    background-color: brown;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+    position: sticky;
+    top: 0;
+    margin: 1rem 0;
+    padding: 0;
+}
+.my-logo{
+    display: flex;
+}
+.my-logo h4{
+    margin: 2rem;
+}
+ .my-logo img{
+    margin: 10px 5px;
+ }   
+
+
+.continer ul {
+list-style: none;
+display: flex;
+margin: 2rem;
+}
+.continer ul li {
+     padding: 0 3rem;
+}
+.continer ul li a {
+    color: beige;
+    text-decoration: none;
+}
+.continer ul li a:hover {
+    color: blue;
+}
+#Home {
+    display: flex;
+    justify-content: space-between;
+    margin: 70px;
+    
+}
+#Home img{
+    box-shadow: 10px 10px 10px black;
+}
+
+.button {
+    background-color: brown;
+    color: beige;
+    width: 250px;
+    height: 90px;
+    border: 1px solid beige;
+    border-radius: 7rem; 
+}
+.button:hover{
+color: blue;
+}
+.text {
+    width: 400px;
+}
+#Services{
+    display: flex;
+    gap: 1rem;
+    background-color: rgba(165, 42, 42, 0.92);
+   color: white;
+}
+
+.box{
+cursor: pointer;
+ padding: 1rem 1rem;
+ 
+}
+.box img{
+    display: block;
+    width: 40%;
+    margin: auto;
+    height: 17rem;
+}
+.box button{
+    margin:0 8rem ;
+}
+
+.reset{
+    background-color: brown;
+    color: beige;
+    border: 1px solid beige;
+    width: 150px;
+    height: 50px;
+    padding: 0.8rem 0.7rem;
+    border-radius: 7rem;
+    text-align: center;
+    margin: 1rem 3rem ;
+}
+.reset a{
+    text-decoration: none;
+    color: black;
+}
+.reset:hover{
+    color: rgb(165, 42, 42);
+    background: white;
+}
+#About{
+    display: flex;
+    gap: 8rem;
+    margin: 70px;
+}
+#About img{
+    width: 75%;
+    height: 400px;
+box-shadow: 10px 10px 10px black;
+}
+.about-text h2{
+    padding: 2rem 0;
+}
+.about-text button{
+    margin-top: 2rem;
+}
+footer{
+    background: brown;
+    padding: 3rem 7rem;
+    display: flex;
+}
+.left-footer,.right-footer{
+    flex: 1;
+}
+.left-footer{
+    display: flex;
+    gap: 3rem;
+}
+.logo{
+    filter:grayscale(50)brightness(100) ;
+    margin-bottom: 2rem;
+}
+.icons{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.icons img{
+    cursor: pointer;
+    transition: all 4s ease-out;
+}
+.icons img:hover{
+    transform: scale(1.5);
+}
+
+.left-footer nav ul{
+    display: flex;
+    gap: 4rem;
+}
+.left-footer nav ul div{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.left-footer nav ul li{
+list-style: none;
+}
+.left-footer nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+.right-footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    gap: 2rem;
+}
+
+.icon-menu{
+  display: none;
+}
+@media(max-width:480px){
+.continer {
+    width: 55rem;
+}
+.continer ul {
+    margin-left: -3rem;
+}
+#Home {
+    margin: 4rem 1rem;
+   font-size: medium;
+
+}
+#Services{
+  width: 54rem;
+}
+#About{
+   margin: 6rem 6rem; 
+}
+#About img{
+    margin-top: 7rem;
+    width: 30rem;
+}
+footer{
+    width: 55rem;
+}
+}
+@media(min-width:480px) and (max-width:720px){
+.continer {
+    width: 55rem;
+}
+.continer ul {
+    margin-left: -3rem;
+}
+#Home {
+    margin: 4rem 1rem;
+   font-size: medium;
+
+}
+#Services{
+  width: 52rem;
+}
+#About{
+   margin: 6rem 6rem; 
+}
+#About img{
+    margin-top: 7rem;
+    width: 30rem;
+}
+footer{
+    width: 55rem;
+}
+}
+@media(min-width:720px) and (max-width:920px){
+.continer {
+    width: 57rem;
+}
+.continer ul {
+    margin-left: -3rem;
+}
+#Home {
+    margin: 4rem 1rem;
+   font-size: medium;
+
+}
+#Services{
+  width: 55rem;
+}
+#About{
+   margin: 6rem 6rem; 
+}
+#About img{
+    margin-top: 7rem;
+    width: 30rem;
+}
+footer{
+    width: 57rem;
+}
+
+}
